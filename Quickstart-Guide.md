@@ -7,7 +7,7 @@
 [![Unity 3D](https://img.shields.io/badge/Unity-2018.4+-lightgrey.svg)](https://unity3d.com)
 
 ## Installation
-Requires **Unity 2018.4** or later. Tested on Windows, and MacOS.
+Requires **Unity 2018.4** or later. Tested on Windows, Linux, MacOS, iOS, and Android.
 
 ### Git Repository or .unitypackage
 You can import a package directly from the [Releases page](https://github.com/modio/modio-unity-v2/releases).
