@@ -10,7 +10,7 @@
 Requires **Unity 2018.4** or later. Tested on Windows, Linux, MacOS, iOS, and Android.
 
 ### Git Repository or .unitypackage
-You can import a package directly from the [Releases page](https://github.com/modio/modio-unity-v2/releases).
+You can import the plugin directly from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/integration/mod-browser-manager-by-mod-io-138866), or by downloading the package directly from the [Releases page](https://github.com/modio/modio-unity-v2/releases).
 If you have any previous versions of the plugin installed, it is highly recommended to delete them before importing a newer version.
 
 Alternatively, you can download an archive of the code using GitHub's download feature and place it in the Assets/Plugins directory within your Unity project.
