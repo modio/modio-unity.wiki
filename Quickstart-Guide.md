@@ -1,4 +1,4 @@
-## [Watch the video tutorial](https://www.youtube.com/watch?v=_yy4sV1guX8)
+## [Watch the video tutorial](https://www.youtube.com/watch?v=pmECrkdzHzQ)
 [![mod.io Video Tutorial](https://img.youtube.com/vi/_yy4sV1guX8/0.jpg)](https://www.youtube.com/watch?v=_yy4sV1guX8)
 <a href="https://mod.io"><img src="https://beta.mod.io/images/branding/modio_logo_bluewhite.svg" alt="mod.io" width="360" align="right"/></a>
 # Mod.io Unity Plugin
