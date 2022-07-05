@@ -4,4 +4,4 @@ mod.io UNITY simplifies mod.io integration by providing a native c# library buil
 
 # Getting Started
 - [[Quickstart Guide]]
-- [[API Index]]
+- [Documentation](https://docs.mod.io)
