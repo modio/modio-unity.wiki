@@ -36,7 +36,7 @@ If you do not wish to create your own UI implementation you can use our default 
 4. The Browser UI is now setup!
 
 ## Authentication
-In the current version of the plugin it is required that a user session is authenticated. Either via email or through another third party, such as Steam or Google. The process is fairly simply. Below is a simple example 
+In the current version of the plugin it is required that a user session is authenticated. Either via email or through another third party, such as Steam or Google. The process is fairly simply. Simple examples can be found below. 
 
 
 ## Usage
