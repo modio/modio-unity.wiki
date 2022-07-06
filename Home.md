@@ -8,4 +8,4 @@ If you're using the plugin for the first time take a look at the quickstart guid
 
 # Documentation
 There is also extensive documentation for the plugin
-- [Documentation](https://docs.mod.io)
+- [Documentation](https://sdkdocs.mod.io/unity/)
