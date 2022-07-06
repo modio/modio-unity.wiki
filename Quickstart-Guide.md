@@ -22,19 +22,18 @@ Alternatively, you can download an archive of the code using GitHub's download f
 3. Ensure you dont have any conflicting libraries by going to Assets/Plugins/mod.io/ThirdParty to remove any libraries you may already have in your project (such as JsonNet).
 4. Restart unity to ensure it recognises the new assembly definitions.
 5. Go to Tools > mod.io > Edit Settings to locate the config file.
-6. Select the config file and use the inspector to assign your game ID and API key in server settings (Make sure to deselect the config file before using playmode in the editor. A known unity bug can cause the editor to crash in 2019-2021).
+6. Select the config file and use the inspector to assign your game ID and API key in server settings. Ensure you save after editing the config. (Make sure to deselect the config file before using playmode in the editor. A known unity bug can cause the editor to crash in 2019-2021).
 7. Setup complete! Join us [on Discord](https://discord.mod.io) if you have any questions or need help.
 
 ## Setting up the Browser UI
 
 If you do not wish to create your own UI implementation you can use our default UI that comes built in to the plugin. (If you dont wish to use the UI it is safe to delete the UI folder located at Assets/Plugins/mod.io/UI)
 
-1. Navigate to and open the Example scene at Assets/Plugins/mod.io/UI/Examples.
-2. Press 'Play' to see the UI work as intended (make sure you've setup your game ID and API key from the steps above).
-3. You may be prompted to import TextMeshPro. Exit playmode and import TMP if required.
-4. Copy the contents of the scene, excluding the Main Camera, then paste them into the scene of your choice.
-5. If you already have an EventSystem object in your scene delete the EventSystem object child to the ModIOBrowser game object.
-6. The Browser UI is now setup! If you wish to replace the ExampleLoader with your own implementation you can follow the steps below for a quick guide to initialising and using the plugin.
+1. Follow the steps above to setup the config.
+2. Navigate to the ModIOBrowser prefab at Assets/Plugins/mod.io/UI/Examples and drag it into your scene.
+3. Use the ModIOBrowser.Browser.OpenBrowser() method to open the browser in your scene.
+`ModIOBrowser.Browser.OpenBrowser(null)`
+4. The Browser UI is now setup!
 
 ## Authentication
 In the current version of the plugin it is required that a user session is authenticated. Either via email or through another third party, such as Steam or Google. The process is fairly simply. Below is a simple example 
