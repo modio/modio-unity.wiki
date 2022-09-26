@@ -9,3 +9,7 @@ If you're using the plugin for the first time take a look at the quickstart guid
 # Documentation
 There is also extensive documentation for the plugin
 - [Documentation](https://sdkdocs.mod.io/unity/)
+
+# Sample
+There is also a sample implementation for the plugin
+- [Documentation](https://github.com/modio/modio-unity-sample)
