@@ -12,4 +12,4 @@ There is also extensive documentation for the plugin
 
 # Sample
 There is also a sample implementation for the plugin
-- [Documentation](https://github.com/modio/modio-unity-sample)
+- [Sample Project](https://github.com/modio/modio-unity-sample)
