@@ -8,7 +8,7 @@ If you're using the plugin for the first time take a look at the quickstart guid
 
 # Documentation
 There is also extensive documentation for the plugin
-- [Documentation](go.mod.io/unity-docs)
+- [Documentation](https://go.mod.io/unity-docs)
 
 # Sample
 There is also a sample implementation for the plugin
